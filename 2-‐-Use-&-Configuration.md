@@ -13,6 +13,13 @@ In both cases the series input resistors R63 and R64 should be 0R
 
 ![image](https://github.com/eagletrt/an2can/assets/64556568/c9121030-037c-4586-91cf-2a91658f0e7f)
 
+
+### Offset
+If needed, an offset can be applied to the amplifier. To do so, place the following components.
+If not used, place a 0R resistor in place of the capacitor.
+
+![image](https://github.com/eagletrt/an2can/assets/64556568/e1053496-45cf-486f-9323-5ecce3e42419)
+
 ## Dual non-inverting amplifiers
 In order to use a front-end as two generic non-inverting amplifiers, the shown components must be mounted.
 
